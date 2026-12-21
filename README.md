@@ -88,7 +88,7 @@ A personal expense-tracking application packaged as a Windows desktop app. Built
 
 | Area | Tools & technologies |
 |:--|:--|
-| **Languages** | JavaScript, TypeScript, Python, C++ |
+| **Languages** | JavaScript, Python, C++, C |
 | **Frontend** | React, HTML, CSS, Tailwind CSS, Bootstrap |
 | **Backend** | Node.js, Express.js, FastAPI, Flask, REST APIs, Socket.IO |
 | **Data & caching** | MongoDB, Mongoose, Redis, SQLite |
